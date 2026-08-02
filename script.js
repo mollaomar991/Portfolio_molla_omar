@@ -145,14 +145,8 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(typeText, 1500);
     }
 
-    // ---- Download CV as PDF ----
-    const downloadBtn = document.getElementById('downloadBtn');
-    if (downloadBtn) {
-        downloadBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            window.print();
-        });
-    }
+    // Download CV button now uses direct href with download attribute
+    // No JavaScript handler needed
 
     // ---- Smooth scroll for anchor links ----
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {

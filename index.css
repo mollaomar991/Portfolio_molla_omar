@@ -541,6 +541,13 @@ img {
     letter-spacing: -3px;
 }
 
+.avatar-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
 /* Orbiting icons */
 .orbit-ring {
     position: absolute;
